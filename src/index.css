@@ -1,13 +1,24 @@
-body {
-  margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-}
+body { margin: 0; font-family: sans-serif; background: #f5f5f3; }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
-}
+.app { display: flex; flex-direction: column; align-items: center; padding: 2rem; gap: 1rem; }
+h1 { font-size: 28px; font-weight: 500; margin: 0; }
+
+.scores { display: flex; gap: 12px; }
+.score-item { background: white; border: 1px solid #e0e0dc; border-radius: 8px; padding: 8px 20px; text-align: center; display: flex; flex-direction: column; }
+.score-item .label { font-size: 12px; color: #888; }
+.score-item .value { font-size: 22px; font-weight: 500; }
+.score-item.x .value { color: #185FA5; }
+.score-item.o .value { color: #993C1D; }
+
+.status { font-size: 18px; font-weight: 500; margin: 0; min-height: 28px; }
+
+.board { display: grid; grid-template-columns: repeat(3, 96px); grid-template-rows: repeat(3, 96px); gap: 8px; }
+.square { background: white; border: 1px solid #d0d0cc; border-radius: 8px; font-size: 36px; font-weight: 500; cursor: pointer; transition: background 0.12s; }
+.square:hover { background: #ededeb; }
+.square.x { color: #185FA5; }
+.square.o { color: #993C1D; }
+.square.win { background: #EAF3DE; border-color: #639922; }
+
+.actions { display: flex; gap: 12px; }
+button { padding: 8px 20px; border: 1px solid #ccc; border-radius: 8px; background: white; cursor: pointer; font-size: 14px; }
+button:hover { background: #f0f0ee; }

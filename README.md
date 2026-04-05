@@ -1,70 +1,65 @@
-# Getting Started with Create React App
+# Tic-Tac-Toe — React (No Node.js / No Backend)
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A 2-player Tic-Tac-Toe game built with React 18 via CDN. Runs as a single HTML file — no installs, no server, no backend needed.
 
-## Available Scripts
+---
 
-In the project directory, you can run:
+## Tech Stack
 
-### `npm start`
+| Layer | Technology |
+|-------|------------|
+| UI | React 18 (CDN) |
+| JSX | Babel Standalone (in-browser) |
+| Styling | Plain CSS |
+| Backend | None |
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+---
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## Getting Started
 
-### `npm test`
+1. Download `tic-tac-toe.html`
+2. Double-click to open in any browser — game loads instantly
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+**In VSCode:** Install the **Live Preview** extension → right-click the file → Open with Live Preview
 
-### `npm run build`
+---
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## Project Structure
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+```
+tic-tac-toe.html
+├── CDN scripts    (React 18 + Babel via unpkg)
+├── <style>        (all CSS)
+└── <script>       (JSX)
+    ├── getResult()    win/draw detection
+    ├── <Square />     single cell
+    └── <App />        state, scores, handlers
+```
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+---
 
-### `npm run eject`
+## Features
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+- 2-player turns (X and O)
+- Win detection — rows, columns, diagonals
+- Draw detection
+- Scoreboard with win/draw counts
+- New Game and Clear Scores buttons
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+---
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+## Do I Need Node.js or Spring Boot?
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+| Feature | Node.js | Spring Boot |
+|---------|---------|-------------|
+| Run this game | No | No |
+| Persist scores | No (localStorage) | No |
+| AI opponent | No | No |
+| Online multiplayer | Yes | Yes |
 
-## Learn More
+---
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+## Prerequisites
 
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+- Any modern browser (Chrome, Firefox, Edge, Safari)
+- Internet on first load (CDN scripts cache after that)
